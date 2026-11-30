@@ -1,1 +1,1 @@
-# star-wars-analysis
+# fandango-ratings-analysis
